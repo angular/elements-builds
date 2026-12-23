@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.2+sha-75eb38a
+ * @license Angular v22.4.0-next.2+sha-1dea90b
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -290,7 +290,7 @@ function createCustomElement(component, config) {
   return NgElementImpl;
 }
 
-const VERSION = /* @__PURE__ */new Version('22.4.0-next.2+sha-75eb38a');
+const VERSION = /* @__PURE__ */new Version('22.4.0-next.2+sha-1dea90b');
 
 export { NgElement, VERSION, createCustomElement };
 //# sourceMappingURL=elements.mjs.map
